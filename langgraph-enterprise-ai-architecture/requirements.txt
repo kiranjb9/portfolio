@@ -1,0 +1,10 @@
+# Illustrative — pin versions to your environment.
+fastapi
+uvicorn[standard]
+httpx
+pydantic
+pydantic-settings
+langgraph
+langgraph-checkpoint-redis
+fastmcp
+redis
